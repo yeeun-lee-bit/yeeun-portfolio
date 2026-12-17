@@ -1,63 +1,51 @@
 <div align="center">
 
+<sub>SELECTED WORKS &nbsp; / &nbsp; 2026</sub>
+
 # YEEUN LEE
 
-**PUBLIC SERVICE / DIGITAL STRATEGY / DATA & AI**
+### PROFESSIONAL PORTFOLIO
 
-*Connecting people, public services and technology.*
+**Public Service · Digital Planning · Data & AI**
 
-공공서비스 운영·행정과 디지털 서비스 기획을 연결하는 실무 포트폴리오
+공공서비스 운영·행정과 디지털 기술을 연결합니다.
 
-[**Explore Portfolio ↗**](https://portfolio-two-flax-79.vercel.app/)　·　[GitHub ↗](https://github.com/yeeun-lee-bit)
+<br>
+
+*From understanding real-world needs to designing better services.*
+
+<br>
+
+[![Explore Portfolio](https://img.shields.io/badge/EXPLORE_PORTFOLIO-625B83?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-two-flax-79.vercel.app/)
+
+[GitHub Profile ↗](https://github.com/yeeun-lee-bit)
 
 </div>
 
 ---
 
-## Professional Summary
+### Focus Areas
 
-공공서비스 운영·행정 실무 경험을 기반으로 현장의 요구를 파악하고, 이를 디지털 서비스 기획과 데이터·AI 활용으로 연결합니다. 서비스 요구사항 분석부터 화면 설계, 구현, 콘텐츠 품질 검토까지 다양한 프로젝트 경험을 쌓아왔습니다.
-
-사용자 경험, 정보의 정확성, 실질적인 운영 가능성을 중심으로 문제를 정의하고 개선 방향을 구체화합니다.
-
-## Core Competencies
-
-| Domain | Focus |
-| :--- | :--- |
-| **Public Service & Operations** | 행정 지원 · 시설 및 이용자 관리 · 프로그램 기획·운영 |
-| **Digital Service Planning** | 요구사항 분석 · 정보 구조 설계 · UI/UX 기획 · 앱·웹 구현 |
-| **Data & Artificial Intelligence** | 데이터 분석 · AI 기반 서비스 기획 및 구현 · 생성형 AI 활용 |
-| **Security & Content Development** | 보안 모의훈련 · 랜딩페이지 및 교육 콘텐츠 개발 · 품질 검토 |
-| **Project Collaboration** | 팀 프로젝트 리딩 · 업무 조율 · 산출물 관리 및 문서화 |
-
-## Project Experience
-
-| Project | Role / Contribution | Overview |
+| PUBLIC SERVICE | DIGITAL PLANNING | DATA & AI |
 | :--- | :--- | :--- |
-| **Nanji Parking** | Team Lead | 공공 주차 공간의 현황 및 빈자리 예측 정보를 연결하는 앱·웹 프로젝트 |
-| **Harvest Slot** | Web Frontend | 수확 예측 데이터를 활용한 농산물 예약·직배송 서비스 |
-| **Security Awareness Training** | Content Development | 보안 모의훈련 시나리오, 랜딩페이지 및 예방 교육 콘텐츠 기획·개발 |
-| **Public Service Operations** | Service Planning & Operations | 공공서비스 운영·행정 경험을 바탕으로 한 업무 개선 및 운영 지원 앱 기획·개발 |
+| 공공서비스 운영·행정 | 사용자 중심 서비스 기획 | 데이터 기반 문제 해결 |
+| 프로그램 기획·운영 | 앱·웹 서비스 구현 | AI 활용 및 업무 개선 |
 
-## Technical Toolkit
+### Selected Works
 
-| Category | Technologies |
+| Project | Contribution |
 | :--- | :--- |
-| Development | Flutter · Dart · Swift · HTML · CSS · JavaScript |
-| Data & Integration | Python · SQL · REST API · ERD |
-| Collaboration | Git · GitHub · 프로젝트 문서화 |
-
-## Full Portfolio
-
-실무 경험, 프로젝트별 역할, 서비스 구현 과정 및 주요 사례를 공식 포트폴리오에서 확인할 수 있습니다.
-
-**[View Full Portfolio ↗](https://portfolio-two-flax-79.vercel.app/)**
+| Harvest Slot | Web Frontend Development |
+| Nanji Parking | Team Leadership |
+| Security Awareness Training | Content Planning & Development |
+| Public Service Operations | Service Planning & Operations |
 
 ---
 
 <div align="center">
 
-**YEEUN LEE**  
-Professional Portfolio · Public Service & Digital Innovation
+**Practice meets Technology.**
+
+<sub>YEEUN LEE &nbsp; / &nbsp; Public Service & Digital Innovation</sub>
 
 </div>
