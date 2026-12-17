@@ -27,7 +27,7 @@
 | **Public Service & Operations** | 공공행정 지원 · 시설 및 이용자 관리 · 프로그램 기획·운영 |
 | **Digital Service Planning** | 요구사항 분석 · 정보 구조 설계 · UI/UX 기획 · 앱·웹 구현 |
 | **Data & Artificial Intelligence** | 데이터 분석 · AI 기반 서비스 기획 및 구현 · 생성형 AI 활용 |
-| **Security & Content Development** | 이메일 보안 모의훈련 · 랜딩페이지 및 교육 콘텐츠 개발 · 품질 검토 |
+| **Security & Content Development** | 보안 모의훈련 · 랜딩페이지 및 교육 콘텐츠 개발 · 품질 검토 |
 | **Project Collaboration** | 팀 프로젝트 리딩 · 업무 조율 · 산출물 관리 및 문서화 |
 
 ## 03 / Selected Work
@@ -36,7 +36,7 @@
 | :--- | :--- | :--- |
 | **Nanji Parking** | Team Lead | 공공 주차 공간의 현황 및 빈자리 예측 정보를 연결하는 앱·웹 프로젝트 |
 | **Harvest Slot** | Web Frontend | 수확 예측 데이터를 활용한 농산물 예약·직배송 서비스 |
-| **BEC Security Training** | Content Development | 이메일 보안 모의훈련 시나리오, 랜딩페이지 및 예방 교육 콘텐츠 기획·개발 |
+| **BEC Security Training** | Content Development | 보안 모의훈련 시나리오, 랜딩페이지 및 예방 교육 콘텐츠 기획·개발 |
 | **Public Facility Operations** | Service Planning & Operations | 공공시설 운영 경험을 바탕으로 한 업무 개선 및 운영 지원 앱 기획·개발 |
 
 ## 04 / Technical Toolkit
