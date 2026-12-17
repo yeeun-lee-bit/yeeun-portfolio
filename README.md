@@ -4,8 +4,9 @@
 
 ## Portfolio
 
-- **Website:** https://yeeun-portfolio-gamma.vercel.app/
-- **Repository:** https://github.com/yeeun-lee-bit/yeeun-portfolio
+- **Website:** https://portfolio-two-flax-79.vercel.app/
+- **Current repository:** https://github.com/yeeun-lee-bit/portfolio
+- **Legacy source:** https://github.com/yeeun-lee-bit/yeeun-portfolio
 
 ## Site sections
 
