@@ -20,10 +20,10 @@
 
 | 분야 | 주요 역량 |
 | --- | --- |
-| Public Service | 행정 지원, 시설 운영, 이용자 관리, 프로그램 운영 |
+| Public Service | 행정 지원, 시설 운영, 이용자 관리, 프로그램 기획 및 운영 |
 | Service Planning | 요구사항 분석, 서비스 기획, 정보 구조 및 화면 설계 |
 | Data & AI | 데이터 분석, 생성형 AI 활용, AI 기반 서비스 구현 |
-| Security Content | 이메일 보안 교육 콘텐츠 기획·개발, 협업 및 문서화 |
+| Security Content | 이메일 보안 교육 콘텐츠 및 랜딩페이지 기획·개발, 협업 및 문서화 |
 
 ## Selected Projects
 
@@ -31,7 +31,7 @@
 | --- | --- |
 | 한강 주차장 | 주차 정보 기반 서비스 기획 및 팀 프로젝트 |
 | Harvest | 농업 분야 AI·데이터 기반 팀 프로젝트 |
-| BEC Security Training | 이메일 보안 모의훈련 시나리오 및 교육 콘텐츠 개발 |
+| BEC Security Training | 보안 모의훈련 시나리오 및 교육 콘텐츠 개발 |
 | App & Web Projects | 사용자 중심 앱·웹 서비스 기획 및 구현 |
 
 프로젝트별 역할, 활용 기술 및 상세 사례는 공식 포트폴리오에서 확인할 수 있습니다.
