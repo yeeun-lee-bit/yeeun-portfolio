@@ -36,7 +36,7 @@
 | :--- | :--- | :--- |
 | **Nanji Parking** | Team Lead | 공공 주차 공간의 현황 및 빈자리 예측 정보를 연결하는 앱·웹 프로젝트 |
 | **Harvest Slot** | Web Frontend | 수확 예측 데이터를 활용한 농산물 예약·직배송 서비스 |
-| **BEC Security Training** | Content Development | 보안 모의훈련 시나리오, 랜딩페이지 및 예방 교육 콘텐츠 기획·개발 |
+| **Security Awareness Training** | Content Development | 보안 모의훈련 시나리오, 랜딩페이지 및 예방 교육 콘텐츠 기획·개발 |
 | **Public Facility Operations** | Service Planning & Operations | 공공시설 운영 경험을 바탕으로 한 업무 개선 및 운영 지원 앱 기획·개발 |
 
 ## 04 / Technical Toolkit
