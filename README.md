@@ -2,50 +2,62 @@
 
 # YEEUN LEE
 
-**Public Service · Digital Planning · Data & AI**
+**PUBLIC SERVICE / DIGITAL STRATEGY / DATA & AI**
 
-공공서비스와 디지털 기술을 연결하는 실무형 포트폴리오
+*Connecting people, public services and technology.*
 
-[**View Portfolio**](https://portfolio-two-flax-79.vercel.app/) · [GitHub](https://github.com/yeeun-lee-bit)
+현장을 이해하고, 기술을 연결하며, 더 나은 서비스를 설계합니다.
+
+[**Explore Portfolio ↗**](https://portfolio-two-flax-79.vercel.app/)　·　[GitHub ↗](https://github.com/yeeun-lee-bit)
 
 </div>
 
 ---
 
-## About
+## 01 / Professional Profile
 
-공공시설 운영과 행정 실무 경험을 바탕으로 사용자 중심의 서비스를 기획하고, 데이터와 AI 기술을 활용해 업무와 서비스의 개선 가능성을 탐색합니다.
+공공서비스 운영 및 행정 실무 경험을 기반으로 현장의 요구를 파악하고, 이를 디지털 서비스 기획과 데이터·AI 활용으로 연결합니다. 서비스 요구사항 분석부터 화면 설계, 구현, 콘텐츠 품질 검토까지 다양한 프로젝트 경험을 쌓아왔습니다.
 
-## Core Competencies
+사용자 경험, 정보의 정확성, 실질적인 운영 가능성을 중심으로 문제를 정의하고 개선 방향을 구체화합니다.
 
-| 분야 | 주요 역량 |
-| --- | --- |
-| Public Service | 행정 지원, 시설 운영, 이용자 관리, 프로그램 기획 및 운영 |
-| Service Planning | 요구사항 분석, 서비스 기획, 정보 구조 및 화면 설계 |
-| Data & AI | 데이터 분석, 생성형 AI 활용, AI 기반 서비스 구현 |
-| Security Content | 이메일 보안 교육 콘텐츠 및 랜딩페이지 기획·개발, 협업 및 문서화 |
+## 02 / Areas of Expertise
 
-## Selected Projects
+| Domain | Focus |
+| :--- | :--- |
+| **Public Service & Operations** | 공공행정 지원 · 시설 및 이용자 관리 · 프로그램 기획·운영 |
+| **Digital Service Planning** | 요구사항 분석 · 정보 구조 설계 · UI/UX 기획 · 앱·웹 구현 |
+| **Data & Artificial Intelligence** | 데이터 분석 · AI 기반 서비스 기획 및 구현 · 생성형 AI 활용 |
+| **Security & Content Development** | 이메일 보안 모의훈련 · 랜딩페이지 및 교육 콘텐츠 개발 · 품질 검토 |
+| **Project Collaboration** | 팀 프로젝트 리딩 · 업무 조율 · 산출물 관리 및 문서화 |
 
-| 프로젝트 | 주요 내용 |
-| --- | --- |
-| 한강 주차장 | 주차 정보 기반 서비스 기획 및 팀 프로젝트 |
-| Harvest | 농업 분야 AI·데이터 기반 팀 프로젝트 |
-| BEC Security Training | 보안 모의훈련 시나리오 및 교육 콘텐츠 개발 |
-| App & Web Projects | 사용자 중심 앱·웹 서비스 기획 및 구현 |
+## 03 / Selected Work
 
-프로젝트별 역할, 활용 기술 및 상세 사례는 공식 포트폴리오에서 확인할 수 있습니다.
+| Project | Role / Contribution | Overview |
+| :--- | :--- | :--- |
+| **Nanji Parking** | Team Lead | 공공 주차 공간의 현황 및 빈자리 예측 정보를 연결하는 앱·웹 프로젝트 |
+| **Harvest Slot** | Web Frontend | 수확 예측 데이터를 활용한 농산물 예약·직배송 서비스 |
+| **BEC Security Training** | Content Development | 이메일 보안 모의훈련 시나리오, 랜딩페이지 및 예방 교육 콘텐츠 기획·개발 |
+| **Public Facility Operations** | Service Planning & Operations | 공공시설 운영 경험을 바탕으로 한 업무 개선 및 운영 지원 앱 기획·개발 |
 
-## Portfolio Website
+## 04 / Technical Toolkit
 
-반응형 웹 인터페이스를 통해 실무 경험과 프로젝트 사례를 제공합니다.
+| Category | Technologies |
+| :--- | :--- |
+| Development | Flutter · Dart · Swift · HTML · CSS · JavaScript |
+| Data & Integration | Python · SQL · REST API · ERD |
+| Collaboration | Git · GitHub · 프로젝트 문서화 |
 
-**[portfolio-two-flax-79.vercel.app](https://portfolio-two-flax-79.vercel.app/)**
+## 05 / Portfolio
+
+실무 경험, 프로젝트별 역할, 서비스 구현 과정 및 주요 사례를 공식 포트폴리오에서 확인할 수 있습니다.
+
+**[View Full Portfolio ↗](https://portfolio-two-flax-79.vercel.app/)**
 
 ---
 
 <div align="center">
 
-Yeeun Lee · Professional Portfolio
+**YEEUN LEE**  
+Professional Portfolio · Public Service & Digital Innovation
 
 </div>
