@@ -37,7 +37,7 @@
 | :--- | :--- |
 | Harvest Slot | Web Frontend Development |
 | Nanji Parking | Team Leadership |
-| Security Awareness Training | Content Planning & Development |
+| Security Awareness Training | Content Planning & HTML Implementation |
 | Public Service Operations | Service Planning & Operations |
 
 ---
